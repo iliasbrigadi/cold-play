@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="El teu nom">
+    <meta name="description" content="Pàgina dedicada al grup Coldplay amb informació, àlbums i vídeos.">
+    <meta name="keywords" content="Coldplay, música, rock, Chris Martin, àlbums">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coldplay - Pàgina Oficial</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="https://upload.wikimedia.org/wikipedia/commons/8/8a/Coldplay_logo.png">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background-color: #0d1b2a;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        header img {
+            width: 800px;
+            border-radius: 10px;
+        }
+
+        section {
+            padding: 20px;
+        }
+
+        figure {
+            text-align: center;
+        }
+
+        figure img {
+            width: 300px;
+            border-radius: 10px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        table, th, td {
+            border: 1px solid black;
+        }
+
+        th, td {
+            padding: 10px;
+            text-align: center;
+        }
+
+        /* FLEXBOX per als vídeos */
+        .videos {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .videos iframe {
+            width: 300px;
+            height: 200px;
+        }
+
+        /* FLEXBOX per a les imatges */
+        .galeria {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Coldplay</h1>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/2/2e/ColdplayBBC071221_%28cropped%29.jpg" alt="Coldplay en concert">
+    <p><a href="https://www.coldplay.com" target="_blank" style="color:yellow;">Visita la web oficial de Coldplay</a></p>
+</header>
+
+<section>
+    <h2>Cançó més famosa</h2>
+    <p>Viva La Vida</p>
+    <audio controls>
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+        El teu navegador no suporta l'àudio.
+    </audio>
+</section>
+
+<section>
+    <h2>Galeria d'imatges</h2>
+    <div class="galeria">
+        <figure>
+            <img src="1.jpg">
+            <figcaption>Coldplay actuant en directe.</figcaption>
+        </figure>
+
+        <figure>
+            <img src="2.jpg">
+            <figcaption>Concert multitudinari del grup.</figcaption>
+        </figure>
+
+        <figure>
+            <img src="3.jpg">
+            <figcaption>Coldplay durant una gira mundial.</figcaption>
+        </figure>
+    </div>
+</section>
+
+<section>
+    <h2>Components del grup</h2>
+    <ol>
+        <li>Chris Martin</li>
+        <li>Jonny Buckland</li>
+        <li>Guy Berryman</li>
+        <li>Will Champion</li>
+    </ol>
+</section>
+
+<section>
+    <h2>Instruments que utilitzen</h2>
+    <ul>
+        <li>Veu</li>
+        <li>Guitarra elèctrica</li>
+        <li>Baix</li>
+        <li>Bateria</li>
+        <li>Piano</li>
+        <li>Teclats</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Àlbums publicats</h2>
+    <table>
+        <tr>
+            <th>Any</th>
+            <th>Àlbum</th>
+            <th>Número de cançons</th>
+        </tr>
+        <tr>
+            <td>2000</td>
+            <td>Parachutes</td>
+            <td>10</td>
+        </tr>
+        <tr>
+            <td>2002</td>
+            <td>A Rush of Blood to the Head</td>
+            <td>11</td>
+        </tr>
+        <tr>
+            <td>2005</td>
+            <td>X&Y</td>
+            <td>13</td>
+        </tr>
+        <tr>
+            <td>2008</td>
+            <td>Viva la Vida or Death and All His Friends</td>
+            <td>10</td>
+        </tr>
+        <tr>
+            <td>2011</td>
+            <td>Mylo Xyloto</td>
+            <td>14</td>
+        </tr>
+        <tr>
+            <td>2015</td>
+            <td>A Head Full of Dreams</td>
+            <td>11</td>
+        </tr>
+        <tr>
+            <td>2019</td>
+            <td>Everyday Life</td>
+            <td>16</td>
+        </tr>
+        <tr>
+            <td>2021</td>
+            <td>Music of the Spheres</td>
+            <td>12</td>
+        </tr>
+    </table>
+</section>
+
+<section>
+    <h2>Vídeos de Coldplay</h2>
+    <div class="videos">
+        <iframe src="https://www.youtube.com/embed/dvgZkm1xWPE" allowfullscreen></iframe>
+        <iframe src="https://www.youtube.com/embed/yKNxeF4KMsY" allowfullscreen></iframe>
+        <iframe src="https://www.youtube.com/embed/RB-RcX5DS5A" allowfullscreen></iframe>
+        <iframe src="https://www.youtube.com/embed/QtXby3twMmI" allowfullscreen></iframe>
+        <iframe src="https://www.youtube.com/embed/k4V3Mo61fJM" allowfullscreen></iframe>
+        <iframe src="https://www.youtube.com/embed/fLexgOxsZu0" allowfullscreen></iframe>
+    </div>
+</section>
+
+<section>
+    <h2>Origen del grup</h2>
+    <p>Coldplay és originari de Londres, Regne Unit.</p>
+
+    <iframe 
+        src="https://www.google.com/maps?q=London&output=embed"
+        width="100%" 
+        height="300" 
+        style="border:0;" 
+        allowfullscreen="">
+    </iframe>
+</section>
+
+</body>
+</html>
